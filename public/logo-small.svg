@@ -1,0 +1,14 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+	<defs>
+		<image  width="512" height="512" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIAAQMAAADOtka5AAAAAXNSR0IB2cksfwAAAANQTFRF/8nJ4WIfJAAAAIxJREFUeJztzDENAAAMA6DVv+mJ6NUEBJArRSAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgWA7eMqeAgEiRD3HAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+		.t0 { font-size: 300px;fill: #000000;font-weight: 900;font-family: "InterDisplay-Black", "Inter Display" } 
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+	<text id="&lt;/&gt;" style="transform: matrix(.936,0,0,.936,9.345,347.333)">
+		<tspan x="0" y="0" class="t0">&lt;</tspan><tspan  y="0" class="t0">/</tspan><tspan  y="0" class="t0">&gt;
+</tspan>
+	</text>
+</svg>
